@@ -3,13 +3,16 @@
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="An interactive Gallery Walk for a seven-lesson cinematography summer camp."><title>Cinematography Summer Camp</title><link rel="stylesheet" href="style.css"><script src="assets/lesson-4/deck.js" defer></script><script src="studio.js" defer></script></head>
 <body>
 <main class="studio">
- <header class="studio-label">MSTU 4083 <span>Gallery Walk</span></header>
+ <header class="studio-label">MSTU 4083 <span>Gallery Walk</span><span class="group-credit">Group 14 - Sammi Li, Yanhan Liu</span></header>
  <div class="desk" aria-label="Gallery Walk materials">
   <button class="cover sheet cover-layout" data-open="flyer"><span class="cover-art"><span class="cover-heading"><span class="eyebrow">Cinematography</span><strong>Summer<br>Camp</strong></span><img src="assets/cover-portrait.jpg" alt="A figure in a shadowed doorway beside a suitcase"><span class="cover-meta">High school · Two weeks · Seven lessons</span></span><span class="cover-actions"><span>Open flyer</span></span></button>
   <div class="handouts">
-   <button class="sheet handout slides" data-open="slides"><span class="eyebrow">Lesson 4</span><strong>Class Slides</strong></button>
-   <button class="sheet handout quiz" data-open="quiz"><strong>Quiz Demo</strong><span class="quiz-lesson">Lesson 5 · Movement, Coverage &amp; Continuity</span></button>
-   <button class="sheet handout brief" data-open="brief"><span class="eyebrow">30–60 Second Film</span><strong>Final Film Brief</strong></button>
+   <button class="sheet handout slides slide-preview" data-open="slides" aria-label="Class Slides · Lesson 4">
+    <img src="assets/lesson-4/slide-01.jpg" alt="">
+    <span class="preview-label">Class Slides</span>
+   </button>
+   <button class="sheet handout quiz desk-note" data-open="quiz"><strong>Quiz Demo</strong><span class="quiz-lesson">Lesson 5 · Movement, Coverage &amp; Continuity</span></button>
+   <button class="sheet handout brief desk-note" data-open="brief"><span class="eyebrow">30–60 Second Film</span><strong>Final Film Brief</strong></button>
   </div>
  </div>
 
@@ -23,7 +26,7 @@
     <div class="editorial-copy">
       <section><p class="lead">High school students may recognize a close-up. In this two-week camp, they learn when to use one and how to tell what viewers noticed.</p></section>
       <section><h2>Learning objectives</h2><p>Plan, shoot, and edit a 30–60 second film. Explain how framing, viewpoint, focus, light, and movement guide attention.</p></section>
-      <section><h2>Technology in use</h2><p>Test light in Arcross Light Studio, compare filmed takes in playback, and check continuity on an editing timeline.</p></section>
+      <section><h2>Technology in use</h2><p>Compare exposure in a simulator alongside a live camera demo. Use Arcross to plan lighting, then test choices on camera and review the takes.</p></section>
     </div><footer class="panel-number" aria-label="Page 2">02</footer>
   </article>
   <article class="panel editorial-panel analysis-panel">
@@ -39,9 +42,9 @@
   <article class="panel editorial-panel design-panel">
     <header><span class="eyebrow">Design Phase</span><h1>Seven lessons</h1></header>
     <div class="editorial-copy">
-      <section><h2><span>1–3</span> Read and plan</h2><p>Analyze framing and viewpoint. Build a storyboard and shot list.</p><p class="theory">Cognitive Apprenticeship · Multiple Representations<br><span>(Ainsworth, 2006; Brown et al., 1989)</span></p></section>
-      <section><h2><span>4–5</span> Test and refine</h2><p>Compare focus and light, then test how shots cut together.</p><p class="theory">Inquiry and Problem Solving<br><span>(Jonassen, 2000)</span></p></section>
-      <section><h2><span>6–7</span> Shoot, edit and screen</h2><p>Film, edit in Premiere Pro or DaVinci Resolve, and discuss the result.</p><p class="theory">Formative Assessment<br><span>(Nicol &amp; Macfarlane-Dick, 2006)</span></p></section>
+      <section><h2><span>1–3</span> Read images</h2><p>Explore how framing and viewpoint create meaning. Plan shots on a storyboard.</p><p class="theory">Cognitive Apprenticeship · Multiple Representations<br><span>(Ainsworth, 2006; Brown et al., 1989)</span></p></section>
+      <section><h2><span>4–6</span> Test and produce</h2><p>Test camera settings, focus, and lighting. Shoot, review, and edit the film.</p><p class="theory">Inquiry and Problem Solving<br><span>(Jonassen, 2000)</span></p></section>
+      <section><h2><span>7</span> Screen and reflect</h2><p>Screen the film, gather feedback on specific shots, and reflect on the result.</p><p class="theory">Formative Assessment<br><span>(Nicol &amp; Macfarlane-Dick, 2006)</span></p></section>
     </div><footer class="panel-number" aria-label="Page 4">04</footer>
   </article>
   <article class="panel editorial-panel visual-panel">
@@ -66,12 +69,12 @@
   </article>
  </div>
 </dialog>
-<dialog id="quiz" class="paper-dialog" aria-labelledby="quiz-title"><header class="toolbar"><span>Student review</span><button data-close>Close</button></header><article class="paper-content"><h1 id="quiz-title">Quiz Demo</h1><p class="eyebrow">Lesson 5 · Movement, Coverage &amp; Continuity</p><p>Opening review of Lesson 4 concepts. Read each question, then reveal its answer and explanation.</p><div id="questions"></div></article></dialog>
+<dialog id="quiz" class="paper-dialog" aria-labelledby="quiz-title"><header class="toolbar"><span>Student review</span><button data-close>Close</button></header><article class="paper-content"><h1 id="quiz-title">Quiz Demo</h1><p class="eyebrow">Lesson 5 · Movement, Coverage &amp; Continuity</p><p>Ten questions to review Lesson 4: Focus, Light, and Mood. Read each question, then reveal its answer and explanation.</p><div id="questions"></div></article></dialog>
 <dialog id="brief" class="paper-dialog" aria-labelledby="brief-title"><header class="toolbar"><span>Final assessment</span><button data-close>Close</button></header><article class="paper-content"><img class="brief-image" src="assets/brief-film-still.jpg" alt="A child playing with toy vehicles on a patterned hotel hallway carpet"><p class="eyebrow">Final Assessment</p><h1 id="brief-title">Make an Ordinary Object Matter</h1><p>In a small team, make a <b>30–60 second film</b> that shows why one ordinary object matters to one character. Use one main location and tell the story mainly through images. Be ready to explain three visual choices, including one about focus or lighting and one about how shots connect or reveal information. Bring a playable film to the screening and use shot-specific viewer feedback to reflect on your choices.</p><h2>Examples of Student Ideas</h2><ul><li>On moving day, a character takes a worn key from a bowl, then pauses before leaving it behind.</li><li>A student reaches for a plain mug and turns it so the viewer finally sees a handwritten message.</li></ul></article></dialog>
 <dialog id="slides" class="slide-dialog" aria-labelledby="slides-title">
  <header class="slide-toolbar"><div><strong id="slides-title">Class Slides</strong><span>Lesson 4 · Focus, Light, and Mood</span></div><a href="assets/lesson-4/lesson-4.pdf" target="_blank" rel="noopener">Open PDF</a><button type="button" data-close>Back</button></header>
  <div class="slide-viewport"><figure id="slide-face"><img id="slide-image" src="assets/lesson-4/slide-01.jpg" alt=""><div id="slide-links"></div></figure></div>
- <footer class="slide-navigation" aria-label="Slide navigation"><button id="slide-prev" type="button">Previous</button><output id="slide-count" aria-live="polite">01 / 20</output><button id="slide-next" type="button">Next</button></footer>
+ <footer class="slide-navigation" aria-label="Slide navigation"><button id="slide-prev" type="button">Previous</button><output id="slide-count" aria-live="polite">01 / 22</output><button id="slide-next" type="button">Next</button></footer>
 </dialog>
 <dialog id="references" class="paper-dialog" aria-labelledby="refs-title"><header class="toolbar"><span>Reading list</span><button data-close>Close</button></header><article class="paper-content"><h1 id="refs-title">References</h1>
  <p>Ainsworth, S. (2006). DeFT: A conceptual framework for considering learning with multiple representations. <i>Learning and Instruction, 16</i>(3), 183–198.</p>

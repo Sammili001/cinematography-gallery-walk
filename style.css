@@ -189,7 +189,6 @@
 .flyer-dialog .design-panel .theory span{color:#4e5c75}
 .flyer-dialog .panel-number{color:var(--blue-ink)}
 .flyer-dialog .flyer-cover .panel-number{color:white}
-.flyer-dialog .visual-panel .framing-stack img{background:#f4f6f9}
 .flyer-dialog .editorial-copy section+section,.visual-copy,.flyer-dialog .light-practice{border-color:#cbd5e5}
 .flyer-controls button,.toolbar{background:#10131b}
 .flyer-controls button:first-of-type,.toolbar button:not([data-close]){background:var(--cobalt)}
@@ -217,3 +216,32 @@
 /* Separate the darker desk materials from the studio backdrop. */
 .desk>.cover-layout{background:#0b0d12;border:1px solid #ffffff38}
 .desk .slides{background:#111318}
+
+.quiz-images{display:flex;align-items:flex-start;gap:.55rem;margin:.75rem 0}
+.quiz-images figure{flex:1;min-width:0}
+.quiz-images img{display:block;width:100%;height:auto}
+.quiz-images figcaption{padding-top:.3rem;color:var(--blue-ink);font-size:.77rem;font-weight:bold}
+.quiz-single-image figure{flex:0 1 360px}
+
+/* Desk previews use a slide thumbnail and a matched pair of paper notes. */
+.desk .slide-preview{
+ position:relative;display:block;width:clamp(140px,13.7vw,188px);min-width:0;min-height:0;
+ padding:0;aspect-ratio:16/9;border:1px solid #ffffff55;overflow:hidden;flex:none
+}
+.slide-preview img{display:block;width:100%;height:100%;object-fit:contain}
+.slide-preview .preview-label{
+ position:absolute;left:.4rem;bottom:.32rem;padding:.13rem .27rem;background:#0b0e15e8;
+ color:white;font-size:.65rem;line-height:1.15;font-weight:bold
+}
+.desk .desk-note{
+ box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;gap:.35rem;
+ width:clamp(128px,12.2vw,164px);height:96px;min-width:0;min-height:0;padding:.65rem .75rem
+}
+.desk .desk-note strong{font-size:1rem;line-height:1.15}
+.desk .desk-note .eyebrow,.desk .desk-note .quiz-lesson{font-size:.69rem}
+@media(max-width:760px){
+ .desk .slide-preview{width:clamp(135px,36vw,175px)}
+ .desk .desk-note{width:clamp(126px,40vw,155px)}
+}
+
+.studio-label .group-credit{margin-top:.55rem;font-size:.75rem;letter-spacing:.035em;text-transform:none;color:#f9f8f2}
