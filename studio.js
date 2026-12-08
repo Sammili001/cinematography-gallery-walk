@@ -81,7 +81,6 @@ const turnButton = flyer.querySelector("[data-turn]");
 function setFlyer(reverse) {
   get("design").hidden = reverse;
   get("demonstrations").hidden = !reverse;
-  turnButton.textContent = reverse ? "Flip to front" : "Flip over";
   get("flyer-status").textContent = reverse ? "Reverse · Pages 4–6" : "Front · Pages 1–3";
   const paper = reverse ? get("demonstrations") : get("design");
   paper.getAnimations().forEach(animation => animation.cancel());
@@ -116,12 +115,41 @@ const slideImage = get("slide-image");
 const slideLinks = get("slide-links");
 const slidePrevious = get("slide-prev");
 const slideNext = get("slide-next");
+const teacherToggle = get("teacher-toggle");
+const teacherNotes = get("teacher-notes");
+const teacherNoteList = teacherNotes.querySelector("dl");
 let slideIndex = 0;
+
+function updateTeacherNotes() {
+  if (teacherNotes.hidden) return;
+  const labels = slideIndex === lessonSlides.length - 1
+    ? ["Prepare", "Ask", "Fallback"]
+    : ["Say", "Ask", "Students / Cue"];
+  teacherNoteList.replaceChildren();
+  lessonTeacherNotes[slideIndex].forEach((note, index) => {
+    if (!note) return;
+    const label = el("dt");
+    const content = el("dd");
+    label.textContent = labels[index];
+    content.textContent = note;
+    teacherNoteList.append(label, content);
+  });
+}
+
+teacherToggle.addEventListener("click", () => {
+  const showNotes = teacherNotes.hidden;
+  teacherNotes.hidden = !showNotes;
+  teacherToggle.setAttribute("aria-expanded", String(showNotes));
+  teacherToggle.textContent = showNotes ? "Class Slides" : "Teacher’s Notes";
+  slideDialog.classList.toggle("teacher-view", showNotes);
+  updateTeacherNotes();
+});
 
 function showSlide(index, animate = true) {
   if (index < 0 || index >= lessonSlides.length) return;
   const direction = index < slideIndex ? -1 : 1;
   slideIndex = index;
+  updateTeacherNotes();
   const slide = lessonSlides[slideIndex];
   slideImage.src = slide.file;
   slideImage.alt = [slide.title, slide.description].filter(Boolean).join(". ");
