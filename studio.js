@@ -67,6 +67,15 @@ quiz.forEach(([question, options, correct, explanation, images], index) => {
   get("questions").append(item);
 });
 
+const lessonListToggle = get("lesson-list-toggle");
+function setLessonList(showList) {
+  get("lesson-theory-overview").hidden = showList;
+  get("lesson-full-list").hidden = !showList;
+  lessonListToggle.setAttribute("aria-expanded", String(showList));
+  lessonListToggle.textContent = showList ? "Show theory overview" : "View all seven lessons";
+}
+lessonListToggle.addEventListener("click", () => setLessonList(get("lesson-full-list").hidden));
+
 const flyer = get("flyer");
 const turnButton = flyer.querySelector("[data-turn]");
 function setFlyer(reverse) {
@@ -84,7 +93,10 @@ function setFlyer(reverse) {
 turnButton.addEventListener("click", () => setFlyer(!get("design").hidden));
 document.querySelectorAll("[data-open]").forEach(button => {
   button.addEventListener("click", () => {
-    if (button.dataset.open === "flyer") setFlyer(false);
+    if (button.dataset.open === "flyer") {
+      setLessonList(false);
+      setFlyer(false);
+    }
     const dialog = get(button.dataset.open);
     if (dialog.id === "quiz") {
       dialog.querySelectorAll("details[open]").forEach(answer => {
