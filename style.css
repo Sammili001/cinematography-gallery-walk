@@ -279,6 +279,6 @@
 
 #references{width:min(650px,calc(100vw - 2rem));overflow:auto}
 #references .paper-content{padding:clamp(1rem,3vw,1.65rem)}
-#references h1{font-size:1.75rem;margin:0 0 .8rem}
+#references .reference-doi{color:#000;overflow-wrap:anywhere}
 #references p{font-size:.85rem;line-height:1.45;margin:0 0 .65rem}
 #references p:last-child{margin-bottom:0}
