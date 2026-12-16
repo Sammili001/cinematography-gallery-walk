@@ -1,1 +1,176 @@
-const lessonSlides = [{"file": "assets/lesson-4/slide-01.jpg", "title": "FOCUS, LIGHT, AND MOOD", "description": " CINEMATOGRAPHY SUMMER CAMP · LESSON 4 What should the viewer notice first? Use focus and light to make one detail stand out. Compare two takes and explain which serves your story.", "links": []}, {"file": "assets/lesson-4/slide-02.jpg", "title": "READ THE LIGHT", "description": " OPENING · EXAMPLE Look for 20 seconds Which person do you notice first: the figure on the stairs or the figure in the doorway? Compare with a partner What guided your eye: brightness, color, or where the person stands? Point to evidence in the image.", "links": []}, {"file": "assets/lesson-4/slide-03.jpg", "title": "TODAY’S CLASS PLAN", "description": " OPENING · ROADMAP Read a frame Locate a visual clue and predict what changes. See the controls Compare camera settings, focus, and lighting. Shoot two tests Change one variable at a time and review playback. Screen and plan Share evidence and choose a final-film idea.", "links": []}, {"file": "assets/lesson-4/slide-04.jpg", "title": "FOCUS POINT AND DEPTH OF FIELD", "description": " CONCEPT · EXAMPLE A · DEEPER DEPTH OF FIELD B · SHALLOWER DEPTH OF FIELD Focus point is where you set sharpest focus. Depth of field is the range that looks acceptably sharp around that distance. Compare the background detail in A and B. What information becomes less prominent?", "links": []}, {"file": "assets/lesson-4/slide-05.jpg", "title": "WHERE IS THE IMAGE SHARPEST?", "description": " CONCEPT · FOCUS OBSERVATION Look at the face Which detail appears sharpest? What remains readable in the background? Make a prediction If the background were sharper, what might compete for your attention?", "links": []}, {"file": "assets/lesson-4/slide-06.jpg", "title": "SHIFT FOCUS WITHOUT REFRAMING", "description": " DEMONSTRATION · CAMERA A · FOREGROUND FOCUS B · MIDGROUND FOCUS Set two distances Place a small object in the foreground and a second detail farther away. Keep the camera fixed. Show A, then B On a camera, use manual focus or a focus point. On a phone, select the detail and use focus lock if available. Check playback Pause on each take. Which detail is sharpest? Keep lighting and exposure steady while you compare.", "links": []}, {"file": "assets/lesson-4/slide-07.jpg", "title": "ONE SCENE, ONE SETTING", "description": " LIVE CAMERA DEMO Watch the projected camera feed 01 Set the baseline Frame a near object and a farther detail. Lock the camera and focus on the near object. 02 Predict, then open the aperture Keep ISO and shutter speed fixed. Compare f/8 with f/4. 03 Compare the live view What happened to brightness? What happened to the background detail? KEEP THESE SETTINGS FIXED Same lighting, camera position, focus point, ISO, and shutter speed. Core demo: f/8 to f/4. Reset to baseline before a quick shutter speed or ISO comparison.", "links": []}, {"file": "assets/lesson-4/slide-08.jpg", "title": "TRY THE SAME TEST", "description": " STUDENT SIMULATOR TASK Start with aperture. Change one control at a time. TRY THIS FIRST APERTURE Try f/8 and f/4. Look for a brightness change and compare how much of the background stays sharp. IF TIME ALLOWS SHUTTER SPEED Try 1/60 s and 1/250 s on a moving subject. Which setting shows less motion blur? What happens to brightness? IF TIME ALLOWS ISO Try ISO 100 and ISO 800. Look for a brightness or noise change. Keep the other settings fixed. ExposureSim Exposure Triangle Simulator Use one simulator while the instructor demonstrates on the camera. At your station, check your camera setup before shooting the focus and lighting tests.", "links": [["https://www.exposuresim.app/", "Open ExposureSim", 4.7917, 70.5556, 9.9859, 4.2593], ["https://exposuretrianglesimulator.com/", "Open Exposure Triangle Simulator", 22.1875, 70.5556, 21.2734, 4.2593]]}, {"file": "assets/lesson-4/slide-09.jpg", "title": "LIGHT MAKES SHAPE VISIBLE", "description": " CONCEPT · EXAMPLE Which shape reads as flat? Which one appears to have volume? Point to a highlight or shadow that supports your answer.", "links": []}, {"file": "assets/lesson-4/slide-10.jpg", "title": "FRONT, SIDE, AND BACK LIGHT", "description": " CONCEPT · EXAMPLE Front light Look for visible facial detail. Side light Look for texture and shadows. Backlight Look for separation at the outline. Which direction would help you reveal the detail your story depends on?", "links": []}, {"file": "assets/lesson-4/slide-11.jpg", "title": "WARM AND COOL LIGHT", "description": " CONCEPT · LIGHTING COLOR A · COOL BLUE-GREEN LOOK B · WARM AMBER LOOK What changes in the mood? Point to a color detail in each frame. Which look would you choose for your scene, and why?", "links": []}, {"file": "assets/lesson-4/slide-12.jpg", "title": "PREDICT BEFORE YOU MOVE THE LIGHT", "description": " DEMONSTRATION · ARCROSS LIGHT STUDIO A · Set the baseline Keep the camera, subject, and light power fixed. B · Move the key Predict the shadow, then change only the light direction. Optional Color Test Return to A. Keep the light position and camera white balance fixed. Change only the light’s Temperature. What looks warmer or cooler? Open Arcross Light Studio Open the lighting guide", "links": [["https://arcross.studio/?lang=en", "Open Arcross Light Studio", 4.7917, 85.9259, 19.8813, 4.2593], ["https://arcross.studio/discover/", "Open the lighting guide", 31.1458, 85.9259, 17.45, 4.2593]]}, {"file": "assets/lesson-4/slide-13.jpg", "title": "COMPARE THE TWO SIMULATOR VIEWS", "description": " DEMONSTRATION · ARCROSS LIGHT STUDIO A · KEY IN FRONT OF THE SUBJECT B · KEY BEHIND THE SUBJECT Compare the face, the outline, and the shadow on the background. What changes when the key moves behind the subject?", "links": []}, {"file": "assets/lesson-4/slide-14.jpg", "title": "SET UP THE SHOT", "description": " CLASS ACTIVITY · TEAM SETUP ILLUSTRATIVE STUDIO SETUP Gather One camera or phone, one LED, one object with texture, and two distance marks. Assign roles Rotate camera, light, and observer or recorder. Each student shoots at least one take. Choose a clue Name the detail the viewer should notice before you start.", "links": []}, {"file": "assets/lesson-4/slide-15.jpg", "title": "CHANGE ONLY THE FOCUS POINT", "description": " CLASS ACTIVITY · TEST 1 A · Near detail Set focus on the nearer object. Record a short, steady take. Prediction _____________________ What stayed fixed ________________ B · Far detail Shift focus to the farther detail. Keep framing and light fixed. Prediction _____________________ What stayed fixed ________________ Replay both takes. Which one directs your attention to the intended clue? Point to the detail that shows it.", "links": []}, {"file": "assets/lesson-4/slide-16.jpg", "title": "CHANGE ONLY THE KEY LIGHT DIRECTION", "description": " CLASS ACTIVITY · TEST 2 A · Near the front Fix the camera, subject, focus, and light settings. Record a baseline take. Prediction _____________________ Shadow or texture change __________ B · Move to the side Move the key around the object at roughly the same height and distance. Record the second take. Prediction _____________________ Shadow or texture change __________ Choose the take that best reveals the clue. Describe where the shadows moved and what changed in the texture.", "links": []}, {"file": "assets/lesson-4/slide-17.jpg", "title": "CHOOSE A DETAIL TO SHOW", "description": " CLASS ACTIVITY · PLAYBACK AND EVIDENCE Object lighting test Choose a textured object. Try a different viewpoint, then lock the camera and compare two light positions. Optional portrait lighting test If time allows, ask a willing teammate to sit for a portrait. Choose one detail to reveal, then compare two light positions. Review your take, change one setting based on what you see, and reshoot. Choose one A/B pair to share. Generated demonstrations. The instructor circulates and captures examples for discussion.", "links": []}, {"file": "assets/lesson-4/slide-18.jpg", "title": "SCREEN TWO TEAMS’ TESTS", "description": " CLOSING · SHARE AND DISCUSS Watch A and B before the team explains what they intended. Viewers Which detail did you notice first? What in the frame led you there? Filmmakers Which setup did you choose? Point to a change in sharpness, shadow, or texture.", "links": []}, {"file": "assets/lesson-4/slide-19.jpg", "title": "HOW DOES A LAMP BECOME A CHARACTER?", "description": " CLOSING · FILM EXAMPLE LAMP  /  SPIKE JONZE, 2002 Watch Spike Jonze’s IKEA ad Lamp. Notice how long the camera stays with the discarded object. Which shot makes you care about the lamp? What do framing or light contribute? Watch Lamp on YouTube Open the campaign page", "links": [["https://www.youtube.com/watch?v=jU-cori12KU", "Watch Lamp on YouTube", 57.0833, 74.8148, 18.7516, 4.2593], ["https://www.adsoftheworld.com/campaigns/lamp", "Open the Lamp campaign page", 57.0833, 82.2222, 18.5813, 4.2593]]}, {"file": "assets/lesson-4/slide-20.jpg", "title": "MAKE AN ORDINARY OBJECT MATTER", "description": " CLOSING · FINAL FILM BRIEF 30–60 seconds In teams of four or five, choose one object, one character, and one main location. Show why the object matters to the character, mainly through images. Explain three visual choices. Include one about focus or lighting and one about how shots connect or reveal information. EXAMPLE · AN OLD KEY A character packing to leave stops at the doorway and goes back for a worn key. When should the camera let us see the key? Which light direction would show its wear?", "links": []}, {"file": "assets/lesson-4/slide-21.jpg", "title": "PLAN ONE IMAGE FOR LESSON 5", "description": " CLOSING · EXIT TICKET Object, character, and place Name the object and main location. What does the object mean to the character? Reveal and lighting choice When should the audience see the clue? Choose a focus point or initial light position. For one planned shot, choose a warm or cool look. What do you want the audience to feel or notice, and why? Bring to Lesson 5 Bring a rough storyboard or shot order, a proposed reveal, and an initial role plan. You can revisit the lighting setup in Arcross after class.", "links": []}, {"file": "assets/lesson-4/slide-22.jpg", "title": "RESOURCES AND SETUP NOTES", "description": " INSTRUCTOR APPENDIX Prepare Allow 5–7 minutes for the live aperture demo and simulator task. Briefly show shutter speed and ISO effects if the review quiz will include them. If Arcross cannot load, use the three portraits and one LED. Image credits Images from Sammi Li and Yanhan Liu. The studio setup and classroom demo images are generated illustrations. The warm/cool pair illustrates color appearance. Use a fixed white balance if you repeat the comparison on camera. Teaching design Think-aloud and guided practice (Brown et al., 1989), comparison across simulator and photographs (Ainsworth, 2006), and one-variable inquiry (Jonassen, 2000). Arcross Studio Citizen Kane scene notes Optional Citizen Kane clip · Snow Globe", "links": [["https://arcross.studio/?lang=en", "Open Arcross Light Studio", 4.7917, 88.5185, 11.2, 4.2593], ["https://www.bfi.org.uk/features/20-inspired-visual-moments-citizen-kane", "Read the Citizen Kane scene notes", 23.75, 88.5185, 18.8422, 4.2593], ["https://www.youtube.com/watch?v=FSj-BCOlGPY", "Watch the Citizen Kane Snow Globe clip", 50.2083, 88.5185, 29.6078, 4.2593]]}];
+const lessonSlides = [
+  {
+    "file": "assets/lesson-4/slide-01.jpg?v=lesson4-lighting",
+    "title": "Focus, Light, and Mood",
+    "description": "CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4 What should the viewer notice first? Use light direction, quality, and color to shape what viewers notice and how a scene feels.",
+    "links": []
+  },
+  {
+    "file": "assets/lesson-4/slide-02.jpg?v=lesson4-lighting",
+    "title": "Quiz Time",
+    "description": "",
+    "links": []
+  },
+  {
+    "file": "assets/lesson-4/slide-03.jpg?v=lesson4-lighting",
+    "title": "Read the Light",
+    "description": "Frame captures from Blade Runner 2049 (Warner Bros. official trailer, 2017). CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4 OPENING Look first Where do you look first? What does the light let you see, and what does it leave in shadow? Watch the official trailer on YouTube",
+    "links": [
+      [
+        "https://www.youtube.com/watch?v=gCcx85zbxz4",
+        "Watch the Blade Runner 2049 trailer",
+        59.166666666666664,
+        66.66666666666667,
+        33.125,
+        4.814814814814815
+      ]
+    ]
+  },
+  {
+    "file": "assets/lesson-4/slide-04.jpg?v=lesson4-lighting",
+    "title": "What Does the Light Reveal?",
+    "description": "Frame captures from Blade Runner 2049 (Warner Bros. official trailer, 2017). CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4 Joi advertisement What appears to give off light? Where else do you see its color in the frame? Amber close-up Compare the lit and shaded sides of the face. How does that contrast change the way you read the expression? Golden room What can you tell about the figure from its outline? What details does the light leave hidden? The close-up and the room both use warm colors. Why might they feel different? The close-up and the room both use warm colors. Why might they feel different?",
+    "links": []
+  },
+  {
+    "file": "assets/lesson-4/slide-05.jpg?v=lesson4-lighting",
+    "title": "Four Properties of Light",
+    "description": "CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4 Direction Where does light come from? Side light can reveal scratches or texture. Quality How sharp is the shadow edge? Diffusion can soften it. Color Does the light look warm, cool, or tinted? A gel changes the color of a source. Quantity How much light reaches the subject? This affects how bright the detail appears. Pick a detail on a worn key. Which property would you change to make it easier to see? LIGHTING DEMO",
+    "links": []
+  },
+  {
+    "file": "assets/lesson-4/slide-06.jpg?v=lesson4-lighting",
+    "title": "Front, Side, and Back Light",
+    "description": "CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4 Front light Look for visible facial detail. Side light Look for texture and a stronger division between light and shadow. Backlight Look for separation along the outline. Which direction would help reveal the detail your story depends on?",
+    "links": []
+  },
+  {
+    "file": "assets/lesson-4/slide-07.jpg?v=lesson4-lighting",
+    "title": "Key, Fill, and Backlight",
+    "description": "Studio view from Arcross Light Studio. CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4 Key light The main light shapes the subject’s highlights and shadows. Fill light A soft light or reflector lifts shadows so more detail is visible. Backlight A light behind the subject can separate its outline from the background. Start with the key alone. What detail appears if you use a reflector to fill the shadow side?",
+    "links": []
+  },
+  {
+    "file": "assets/lesson-4/slide-08.jpg?v=lesson4-lighting",
+    "title": "Hard and Soft Light",
+    "description": "CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4 Watch the shadow edge Hard light creates a sharp edge. A larger source, relative to the subject, creates a more gradual transition. Try diffusion or bounce Start with a direct LED. Add a diffusion panel or bounce the light off a white surface, then compare the shadow edges. Which version makes the object’s shape or texture easier to read?",
+    "links": []
+  },
+  {
+    "file": "assets/lesson-4/slide-09.jpg?v=lesson4-lighting",
+    "title": "Warm and Cool Light",
+    "description": "CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4 Cool blue-green look Warm amber look Look at the doorway and the figure. How does the change in color affect what you notice and how the scene feels?",
+    "links": []
+  },
+  {
+    "file": "assets/lesson-4/slide-10.jpg?v=lesson4-lighting",
+    "title": "Kelvin and White Balance",
+    "description": "CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4 ~3200 K Tungsten or warm indoor light ~5200–5600 K Daylight or daylight-balanced LEDs Match the main light Start around 5200–5600 K in daylight, or around 3200 K in a room lit mainly by tungsten. At night, use the main light as your reference and check the result on screen. Keep one setting for both takes With the same lights, a higher camera WB setting makes the image look warmer. A lower setting makes it look cooler. Lock white balance when comparing gels. Canon white balance guide",
+    "links": [
+      [
+        "https://support.usa.canon.com/kb/s/article/ART168833",
+        "Open the Canon white balance guide",
+        5.0,
+        85.74074074074075,
+        20.14375,
+        3.7037037037037037
+      ]
+    ]
+  },
+  {
+    "file": "assets/lesson-4/slide-11.jpg?v=lesson4-lighting",
+    "title": "Warm and Cool Light in Fallen Angels",
+    "description": "A warm face against a cooler background A warm lamp in a green-toned room What makes the face stand out? What does the warm light reveal? What parts of the face stay in shadow? How do color and shadow shape the way you read each character? Frame captures from Fallen Angels (Wong Kar Wai, 1995). CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4",
+    "links": []
+  },
+  {
+    "file": "assets/lesson-4/slide-12.jpg?v=lesson4-lighting",
+    "title": "Warm and Cool Light in La La Land",
+    "description": "Warm horizon, cool sky Cool surroundings, warm costume Trace the shift from orange to blue-violet. Notice Mia’s yellow dress against the blue pavement. What makes Mia stand out in each frame? How do the light and the color of her dress work together? Watch “A Lovely Night” on YouTube CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4",
+    "links": [
+      [
+        "https://www.youtube.com/watch?v=_8w9rOpV3gc",
+        "Watch A Lovely Night",
+        4.791666666666667,
+        84.81481481481481,
+        29.6875,
+        4.074074074074074
+      ]
+    ]
+  },
+  {
+    "file": "assets/lesson-4/slide-13.jpg?v=lesson4-lighting",
+    "title": "Try a Color Gel",
+    "description": "CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4 Find the gel controls Locate the cyan gel in the right panel. Where do you see that color on the subject or in the background? Predict a change What would happen if you chose a warm gel while leaving the light position, camera, and white balance fixed? Open Arcross Light Studio Move the key Compare the key in front of the subject and to the side. What happens to the shadow? Try a gel Return to the starting position. Locate the cyan gel, then predict what would change with a warm gel.",
+    "links": [
+      [
+        "https://arcross.studio/?lang=en",
+        "Open Arcross Light Studio",
+        5.0,
+        83.33333333333333,
+        19.88125,
+        4.074074074074074
+      ]
+    ]
+  },
+  {
+    "file": "assets/lesson-4/slide-14.jpg?v=lesson4-lighting",
+    "title": "Control the Light",
+    "description": "Color gel A transparent colored sheet changes the color of a light source. Diffusion A translucent sheet or softbox softens the edge of the shadow. Flag An opaque panel blocks light from part of the scene. Use it to keep spill off the background. See Rosco lighting gels and diffusion CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4",
+    "links": [
+      [
+        "https://us.rosco.com/en/product/cinegel",
+        "Open the Rosco lighting guide",
+        4.791666666666667,
+        87.96296296296296,
+        30.625,
+        3.888888888888889
+      ]
+    ]
+  },
+  {
+    "file": "assets/lesson-4/slide-15.jpg?v=lesson4-lighting",
+    "title": "Set Up Your Lighting Test",
+    "description": "CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4 STUDIO PRACTICE Gather Camera and tripod, a textured object, and light sources. Choose one as the key. Add a fill source or reflector if needed. Prepare your modifiers Choose diffusion or color gels for the second test. Use a flag if you need to block light from part of the scene. Rotate camera, lighting, and observation roles. Keep the camera and subject fixed within each A/B pair.",
+    "links": []
+  },
+  {
+    "file": "assets/lesson-4/slide-16.jpg?v=lesson4-lighting",
+    "title": "Change the Key Light Direction",
+    "description": "CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4 A  /  Front light Predict which detail will be easiest to see. Record a short baseline take with the key light near the front. B  /  Side light Move the key to the side at roughly the same height and distance. Keep the camera and subject fixed. Record a second take. Replay both takes. Where did the shadow move? Which position shows the texture you wanted?",
+    "links": []
+  },
+  {
+    "file": "assets/lesson-4/slide-17.jpg?v=lesson4-lighting",
+    "title": "Change Light Quality or Color",
+    "description": "CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4 Option A  /  Hard vs. soft Record a baseline take. Add diffusion without moving the light or the camera. Record again and compare the shadow edges. Option B  /  Warm vs. cool Record with a warm gel, then switch to a cool gel. Keep the light position and camera white balance fixed. Compare how the scene feels. Choose one option. Predict the effect before recording, then compare the same detail in both versions.",
+    "links": []
+  },
+  {
+    "file": "assets/lesson-4/slide-18.jpg?v=lesson4-lighting",
+    "title": "Choose a Take",
+    "description": "CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4 Viewers Watch A and B before hearing the team’s intent. What did you notice first? Which detail drew your attention? Filmmakers Say which take you would keep and why. Point to a change in shadow, texture, or color that supports your choice. SCREENING AND STORYBOARD",
+    "links": []
+  },
+  {
+    "file": "assets/lesson-4/slide-19.jpg?v=lesson4-lighting",
+    "title": "When Does the Lamp Matter?",
+    "description": "CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4 Watch Lamp Which shot makes the discarded lamp feel important? Point to a choice about light or framing that helps create that impression. Watch Lamp (Spike Jonze, 2002)",
+    "links": [
+      [
+        "https://www.youtube.com/watch?v=jU-cori12KU",
+        "Watch Lamp",
+        57.5,
+        72.77777777777777,
+        24.1390625,
+        4.074074074074074
+      ]
+    ]
+  },
+  {
+    "file": "assets/lesson-4/slide-20.jpg?v=lesson4-lighting",
+    "title": "Homework: Rough Storyboard",
+    "description": "CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4 Prepare one rough storyboard as a team Sketch the key shots for your final film in order. Show when viewers first see the object or the clue to why it matters. Add a lighting note to one panel Mark the light direction and the look you want. For example, use a soft, warm side light to bring out the wear on a key. Use one observation from today’s A/B tests to explain your choice. Submit before Lesson 5 Bring the same storyboard to the next class so the instructor and teaching assistant can review your production plan.",
+    "links": []
+  }
+];

@@ -122,9 +122,7 @@ let slideIndex = 0;
 
 function updateTeacherNotes() {
   if (teacherNotes.hidden) return;
-  const labels = slideIndex === lessonSlides.length - 1
-    ? ["Prepare", "Ask", "Fallback"]
-    : ["Say", "Ask", "Students / Cue"];
+  const labels = ["Say", "Ask", "Students / Cue"];
   teacherNoteList.replaceChildren();
   lessonTeacherNotes[slideIndex].forEach((note, index) => {
     if (!note) return;
