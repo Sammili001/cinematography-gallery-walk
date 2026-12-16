@@ -27,7 +27,7 @@ const lessonSlides = [
     ]
   },
   {
-    "file": "assets/lesson-4/slide-04.webp?v=helvetica",
+    "file": "assets/lesson-4/slide-04.webp?v=clean-footer",
     "title": "What Does the Light Reveal?",
     "description": "Frame captures from Blade Runner 2049 (Warner Bros. official trailer, 2017). CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4 Joi advertisement What appears to give off light? Where else do you see its color in the frame? Amber close-up Compare the lit and shaded sides of the face. How does that contrast change the way you read the expression? Golden room What can you tell about the figure from its outline? What details does the light leave hidden? The close-up and the room both use warm colors. Why might they feel different? The close-up and the room both use warm colors. Why might they feel different?",
     "links": []
