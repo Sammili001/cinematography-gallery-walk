@@ -1,7 +1,7 @@
 const lessonSlides = [
   {
-    "file": "assets/lesson-4/slide-01.webp?v=helvetica",
-    "title": "Focus, Light, and Mood",
+    "file": "assets/lesson-4/slide-01-title.webp",
+    "title": "Lighting, Attention, and Mood",
     "description": "CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4 What should the viewer notice first? Use light direction, quality, and color to shape what viewers notice and how a scene feels.",
     "links": []
   },
