@@ -168,9 +168,9 @@ const lessonSlides = [
     ]
   },
   {
-    "file": "assets/lesson-4/slide-20.webp?v=helvetica",
-    "title": "Homework: Rough Storyboard",
-    "description": "CINEMATOGRAPHY SUMMER CAMP  /  LESSON 4 Prepare one rough storyboard as a team Sketch the key shots for your final film in order. Show when viewers first see the object or the clue to why it matters. Add a lighting note to one panel Mark the light direction and the look you want. For example, use a soft, warm side light to bring out the wear on a key. Use one observation from today’s A/B tests to explain your choice. Submit before Lesson 5 Bring the same storyboard to the next class so the instructor and teaching assistant can review your production plan.",
+    "file": "assets/lesson-4/slide-20-homework.webp",
+    "title": "Homework: Storyboard and Film Topic",
+    "description": "Prepare a team storyboard that shows the key shots and when viewers first see the object or clue. Include your final-film topic and submit both before Lesson 5.",
     "links": []
   }
 ];

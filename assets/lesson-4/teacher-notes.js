@@ -37,7 +37,7 @@ const lessonTeacherNotes = [
   [
     "Compare hard and soft light.",
     "What happens to the shadow edge?",
-    "Keep the lamp and subject in place. Compare direct light with light through the diffusion frame. Point to the same shadow under the nose or chin and have students describe how its edge changes."
+    "Invite one student to sit as the model and another to operate the light with you. Have the student operator compare direct light with light through diffusion. Keep the lamp and model in place, and ask the class to watch the same shadow edge on the monitor."
   ],
   [
     "Compare the warm and cool looks and invite different readings.",
@@ -47,7 +47,7 @@ const lessonTeacherNotes = [
   [
     "Show how white balance changes how the camera renders color.",
     "Did the light in the room change, or did the camera change how it renders the scene?",
-    "Leave the lamp and framing unchanged. Switch the camera between a lower and a higher Kelvin setting and compare the live image. Restore and lock the original white balance before the gel test."
+    "Invite a student to adjust the camera’s Kelvin white-balance setting at the front. Keep the lamp and framing fixed. Compare the warmer and cooler looks on the monitor, then reset and lock white balance before testing gels."
   ],
   [
     "Compare how the two frames light the characters.",
@@ -77,12 +77,12 @@ const lessonTeacherNotes = [
   [
     "Have groups compare two key-light directions.",
     null,
-    "The teacher and TA circulate and help groups keep the rest of the setup fixed."
+    "Have teams rotate camera, lighting, and on-camera roles as they run the direction test. The teacher and TA circulate to help students keep the rest of the setup fixed."
   ],
   [
     "Have groups test either light quality or color.",
     null,
-    "Circulate and ask groups to replay both takes and explain which serves their idea."
+    "After both tests, give teams time to shoot freely before the class screening. Have them rotate camera, lighting, and on-camera roles so each student can handle equipment and try a lighting choice. The teacher and TA circulate as needed."
   ],
   [
     "Screen a few pairs and let viewers respond before the filmmakers explain.",
@@ -95,8 +95,8 @@ const lessonTeacherNotes = [
     null
   ],
   [
-    "Explain the rough storyboard assignment and when it’s due.",
+    "Assign one rough storyboard per team and ask groups to confirm their final-film topic.",
     null,
-    "Remind groups to bring one lighting idea to Lesson 5."
+    "Have teams submit the storyboard and topic by the start of Lesson 5. Collect both while students take the opening review quiz."
   ]
 ];
