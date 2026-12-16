@@ -2,7 +2,7 @@ const lessonTeacherNotes = [
   [
     "Introduce how lighting guides attention and shapes mood.",
     "What did you notice first?",
-    "If the room is quiet, give students a moment to look, then ask them to point to one detail."
+    "Before class, connect a tripod-mounted camera to a monitor or projector. Seat a volunteer with a simple prop and have a key, fill or reflector, backlight, gels, a diffusion frame, and a flag ready. Keep framing, subject position, and exposure fixed during each comparison. Start with a fixed white balance. If discussion is slow, ask students to point to one detail in the title image."
   ],
   [
     "Start the short, ungraded review quiz.",
@@ -27,17 +27,17 @@ const lessonTeacherNotes = [
   [
     "Show how light direction changes what we can see.",
     "What changes on the face?",
-    "Move one light from front to side to back while students watch the monitor."
+    "Move one lamp from the front to the side, then behind the volunteer. Keep the output and distance as consistent as possible. Pause at each position so students can compare facial detail and shadows on the monitor."
   ],
   [
     "Show the roles of key, fill, and backlight.",
-    null,
-    "Keep the key in place and turn the fill and backlight on and off separately."
+    "Which change makes the face easier to read? Which makes the outline easier to see?",
+    "Keep the side key fixed. Add and remove fill while students watch the shadow side of the face. Return to the baseline, then toggle the backlight so they can see what changes along the head and shoulders."
   ],
   [
     "Compare hard and soft light.",
     "What happens to the shadow edge?",
-    "Add and remove diffusion in front of the same lamp."
+    "Keep the lamp and subject in place. Compare direct light with light through the diffusion frame. Point to the same shadow under the nose or chin and have students describe how its edge changes."
   ],
   [
     "Compare the warm and cool looks and invite different readings.",
@@ -46,8 +46,8 @@ const lessonTeacherNotes = [
   ],
   [
     "Show how white balance changes how the camera renders color.",
-    null,
-    "Keep the light fixed, adjust white balance on the live feed, then reset and lock it."
+    "Did the light in the room change, or did the camera change how it renders the scene?",
+    "Leave the lamp and framing unchanged. Switch the camera between a lower and a higher Kelvin setting and compare the live image. Restore and lock the original white balance before the gel test."
   ],
   [
     "Compare how the two frames light the characters.",
@@ -66,13 +66,13 @@ const lessonTeacherNotes = [
   ],
   [
     "Introduce the three tools and what each does.",
-    null,
-    "Use the pre-rigged light to swap a gel, add diffusion, and block spill with a flag."
+    "Which tool would you use to darken the background while keeping the subject lit?",
+    "Use the pre-rigged lamp and live monitor. Swap two gels with white balance locked. Return to the baseline, add the diffusion frame, and point out the change at a shadow edge. Reset again, then move the flag into the beam to cut spill off the background. Keep the subject and camera in place so students can see what each tool changes."
   ],
   [
     "Show how an A/B test compares one lighting change at a time.",
     null,
-    "Record a quick pair and play it back before sending groups to their stations."
+    "Record a baseline and a second take with one lighting change. Keep the camera and subject in place, then play both takes back. Ask students to name a visible difference before they explain which take they prefer."
   ],
   [
     "Have groups compare two key-light directions.",
