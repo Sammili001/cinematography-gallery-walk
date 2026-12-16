@@ -95,6 +95,7 @@ const slideDialog = get("slides");
 const slideFace = get("slide-face");
 const slideImage = get("slide-image");
 const slideLinks = get("slide-links");
+const slideFirst = get("slide-first");
 const slidePrevious = get("slide-prev");
 const slideNext = get("slide-next");
 const teacherToggle = get("teacher-toggle");
@@ -144,9 +145,10 @@ function showSlide(index, animate = true) {
     slideLinks.append(link);
   }
   get("slide-count").textContent = `${String(index + 1).padStart(2,"0")} / ${lessonSlides.length}`;
+  slideFirst.disabled = index === 0;
   slidePrevious.disabled = index === 0;
   slideNext.disabled = index === lessonSlides.length - 1;
-  if (document.activeElement === slidePrevious && slidePrevious.disabled) slideNext.focus();
+  if ((document.activeElement === slideFirst || document.activeElement === slidePrevious) && index === 0) slideNext.focus();
   if (document.activeElement === slideNext && slideNext.disabled) slidePrevious.focus();
   if (animate && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
     slideFace.getAnimations().forEach(animation => animation.cancel());
@@ -160,6 +162,7 @@ function showSlide(index, animate = true) {
   }
 }
 
+slideFirst.addEventListener("click", () => showSlide(0));
 slidePrevious.addEventListener("click", () => showSlide(slideIndex - 1));
 slideNext.addEventListener("click", () => showSlide(slideIndex + 1));
 slideDialog.addEventListener("keydown", event => {
